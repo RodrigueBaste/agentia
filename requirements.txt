@@ -1,0 +1,17 @@
+langchain-core
+langchain-openai
+python-dotenv
+langchain-community
+langchain-classic
+langchain
+streamlit
+wikipedia
+langchain-tavily
+langchain-experimental
+yfinance
+mcp
+langchain-mcp-adapters
+psycopg2-binary
+fastapi
+uvicorn
+sqlalchemy

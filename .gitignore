@@ -1,0 +1,33 @@
+# Environnement virtuel
+.venv/
+env/
+venv/
+ENV/
+
+# Python - Buffers et cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# Variables d'environnement (Secrets)
+.env.local
+.env.*
+
+# Base de données locale (SQLite résiduel)
+*.db
+*.sqlite3
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
